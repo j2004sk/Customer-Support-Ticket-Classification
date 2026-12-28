@@ -1,0 +1,40 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Large deep learning model weights
+*.pth
+*.pt
+*.bin
+*.safetensors
+*.ckpt
+
+# Sensitive information
+.env
+.env.*
+credentials.json
+secrets.json
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+
+# Windows system files
+Thumbs.db
+desktop.ini
+
+# Dataset - exclude until sharing rights are verified
+data/*.csv

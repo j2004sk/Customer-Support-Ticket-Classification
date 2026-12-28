@@ -1,0 +1,31 @@
+{
+    "model_name": "bert-base-uncased",
+    "max_length": 256,
+    "num_classes": 5,
+    "cat_features": 50,
+    "categorical_columns": [
+        "product_purchased",
+        "ticket_priority",
+        "ticket_channel"
+    ],
+    "text_columns": [
+        "ticket_subject",
+        "ticket_description"
+    ],
+    "classes": [
+        "Billing inquiry",
+        "Cancellation request",
+        "Product inquiry",
+        "Refund request",
+        "Technical issue"
+    ],
+    "hidden_layers": [
+        256,
+        128
+    ],
+    "dropout": [
+        0.3,
+        0.2
+    ],
+    "text_template": "Subject: {subject} Description: {description}"
+}
